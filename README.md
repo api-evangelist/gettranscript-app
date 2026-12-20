@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GetTranscript is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://gettranscript.app
+GetTranscript provides a web-based tool and REST API for extracting YouTube video transcripts in multiple formats such as TXT, JSON, CSV, SRT, VTT, and Markdown. Users can obtain single video transcripts for free, while bulk extraction for playlists and channels uses a credit‑based pricing model. The service emphasizes privacy, does not store video content, and offers AI‑generated summaries in various languages. It supports integration with AI assistants like ChatGPT, Claude, and Gemini, and includes a developer dashboard for managing API keys and usage.
+
+**Areas:** Transcript Extraction · YouTube · Bulk Extraction · API · AI Summarization · Export Formats
+
+## GetTranscript on APIs.io
+
+Everything profiled for GetTranscript is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gettranscript-app/](https://apis.io/providers/gettranscript-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [GetTranscript API](https://apis.io/apis/gettranscript-app/gettranscript-api/) — Transcripts of public YouTube videos via a REST API.
+- [GetTranscript API API](https://apis.io/apis/gettranscript-app/gettranscript-api-api/) — The GetTranscript API returns the existing captions (creator-provided or auto-generated) of public YouTube videos. It does not transcribe audio, so videos…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateJobRequest](https://apis.io/schemas/gettranscript-app/gettranscript-app-create-job-request/)
+- [CreateJobResponse](https://apis.io/schemas/gettranscript-app/gettranscript-app-create-job-response/)
+- [DownloadRequest](https://apis.io/schemas/gettranscript-app/gettranscript-app-download-request/)
+- [JobListResponse](https://apis.io/schemas/gettranscript-app/gettranscript-app-job-list-response/)
+- [JobStatusResponse](https://apis.io/schemas/gettranscript-app/gettranscript-app-job-status-response/)
+- [TranscriptJson](https://apis.io/schemas/gettranscript-app/gettranscript-app-transcript-json/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gettranscript App Context](https://apis.io/jsonld/gettranscript-app/gettranscript-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GetTranscript API Rules](https://apis.io/rules/gettranscript-app/gettranscript-app-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [GetTranscript Domain Security](https://apis.io/security/gettranscript-app/gettranscript-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GetTranscript Plans Pricing](https://apis.io/plans/gettranscript-app/gettranscript-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://gettranscript.app)
+- [Documentation](https://gettranscript.app/documentation)
+- [Getting started](https://gettranscript.app/youtube-video-to-text)
+- [API reference](https://gettranscript.app/documentation)
+- [Pricing](https://gettranscript.app/pricing)
+- [Sign up](https://gettranscript.app/sign-up)
+- [Support](https://gettranscript.app/help)
+- [Blog](https://gettranscript.app/blog)
+- [Terms of service](https://gettranscript.app/terms)
+- [Privacy policy](https://gettranscript.app/privacy-policy)
+- [GitHub](https://github.com/GetTranscript)
+
+## API Evangelist rating
+
+**Kin Score 55.8** — strong · rubric 0.30.0 · scored 2026-12-20
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 74.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 35.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gettranscript-app/](https://apis.io/providers/gettranscript-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for GetTranscript: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/gettranscript-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
