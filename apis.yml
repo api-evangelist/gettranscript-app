@@ -1,0 +1,27 @@
+aid: gettranscript-app
+name: GetTranscript
+description: 'GetTranscript is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/gettranscript-app/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-19'
+modified: '2026-12-19'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://gettranscript.app
+- type: Documentation
+  url: https://gettranscript.app/documentation
+x-submission-notes: OpenAPI 3.1 at /openapi.json; apis.json at /apis.json
+x-submission-probe: root 200, fake 404, openapi spec 200
