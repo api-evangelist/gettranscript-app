@@ -66,7 +66,7 @@
 
 GetTranscript provides a web-based tool and REST API for extracting YouTube video transcripts in multiple formats such as TXT, JSON, CSV, SRT, VTT, and Markdown. Users can obtain single video transcripts for free, while bulk extraction for playlists and channels uses a credit‑based pricing model. The service emphasizes privacy, does not store video content, and offers AI‑generated summaries in various languages. It supports integration with AI assistants like ChatGPT, Claude, and Gemini, and includes a developer dashboard for managing API keys and usage.
 
-**Areas:** Transcript Extraction · YouTube · Bulk Extraction · API · AI Summarization · Export Formats
+**Areas:** Transcript Extraction · YouTube · Bulk Extraction · AI Summarization · Export Formats
 
 ## GetTranscript on APIs.io
 
@@ -75,11 +75,17 @@ Everything profiled for GetTranscript is published on APIs.io rather than in thi
 ### APIs (2)
 
 - [GetTranscript API](https://apis.io/apis/gettranscript-app/gettranscript-api/) — Transcripts of public YouTube videos via a REST API.
-- [GetTranscript API API](https://apis.io/apis/gettranscript-app/gettranscript-api-api/) — The GetTranscript API returns the existing captions (creator-provided or auto-generated) of public YouTube videos. It does not transcribe audio, so videos…
+- [GetTranscript Transcripts API](https://apis.io/apis/gettranscript-app/gettranscript-app-transcripts-api/) — Create transcript jobs, check their status and download the results.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [GetTranscript Agentic Access](https://apis.io/agentic-access/gettranscript-app/gettranscript-app-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -104,10 +110,11 @@ Spectral rulesets for the provider's contracts.
 
 - [GetTranscript API Rules](https://apis.io/rules/gettranscript-app/gettranscript-app-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [GetTranscript Authentication](https://apis.io/security/gettranscript-app/gettranscript-app-authentication/)
 - [GetTranscript Domain Security](https://apis.io/security/gettranscript-app/gettranscript-app-domain-security/)
 
 #### Plans and pricing (1)
@@ -134,7 +141,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.8** — strong · rubric 0.30.0 · scored 2026-12-20
+**Kin Score 60.4** — strong · rubric 0.43.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
@@ -142,24 +149,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 74.1 |
 | Contract governance | 79.1 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 45.2 |
+| Developer ergonomics | 66.7 |
 | Access clarity | 59.1 |
 
-**Agent readiness 35.9** — agent-ready
+**Agent readiness 40.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -175,8 +182,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gettranscript-app/](https://apis.io/providers/gettranscript-app/).
 
